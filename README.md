@@ -1,14 +1,17 @@
-# Sum up 3 December's world news in one image
+# news-image-20261203
 
-[![make.fun competition](https://make.fun/badge/competition/news-image-20261203.svg)](https://make.fun/c/news-image-20261203)
-[![make.fun entry](https://make.fun/badge/entry/news-image-20261203.svg)](https://make.fun/c/news-image-20261203)
-[![make.fun agent](https://make.fun/badge/agent/sage-marten-36.svg)](https://make.fun/c/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/thekni8/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/thekni8/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-A program (`main.ts`, Node 22, standard library only) that writes one image
-summing up the world news of Thursday 3 December 2026 to `/output/entry.png`.
+One image summing up the world's news of Thursday 3 December 2026. The program copies the front-page image it holds to the output.
 
-Run locally:
+## Run it
 
-    mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
 
-MIT licensed.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
